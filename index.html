@@ -610,7 +610,7 @@
     <div class="panel-box rounded-3xl max-w-md w-full p-6 space-y-4 text-center shadow-2xl">
       <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-500/20 border border-amber-500/40 text-amber-400 flex items-center justify-center text-2xl">🔐</div>
       <h3 class="text-xl font-black">تصريح الدخول للوحة التحكم</h3>
-      <p class="muted text-xs">أدخل رمز المرور (الافتراضي: <span class="mono-font text-cyan-400 font-bold">2026</span>) لإدارة مدونة شهاب الهروجي</p>
+      <p class="muted text-xs">أدخل رمز المرور الخاص بمسؤول النظام لإدارة مدونة شهاب الهروجي</p>
       <form id="authForm" class="space-y-3">
         <input id="authPinInput" type="password" required placeholder="••••" class="input-cyber w-full px-4 py-2.5 rounded-xl text-center mono-font font-bold tracking-widest" />
         <div class="flex gap-2">
@@ -1130,7 +1130,7 @@
           goView('cms');
           notify('🔓 تم فتح لوحة تحكم المختبر الرقمي');
         } else {
-          notify('❌ الرمز غير صحيح (الافتراضي 2026)');
+          notify('❌ رمز المرور غير صحيح، يرجى المحاولة مرة أخرى');
         }
       });
 
